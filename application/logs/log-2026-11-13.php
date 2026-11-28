@@ -1,0 +1,85 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2026-11-13 00:24:04 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 00:35:07 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 01:44:38 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 02:07:24 --> 404 Page Not Found: Product/greenseal_polysulphide_sealant
+ERROR - 2026-11-13 02:42:22 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 1
+ERROR - 2026-11-13 02:42:22 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 5
+ERROR - 2026-11-13 02:42:22 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 18
+ERROR - 2026-11-13 02:42:22 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 21
+ERROR - 2026-11-13 02:42:22 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 27
+ERROR - 2026-11-13 03:54:55 --> 404 Page Not Found: Api/session
+ERROR - 2026-11-13 03:54:57 --> 404 Page Not Found: Api/session
+ERROR - 2026-11-13 03:55:06 --> 404 Page Not Found: Stats/api
+ERROR - 2026-11-13 03:55:06 --> 404 Page Not Found: Insights/api
+ERROR - 2026-11-13 03:55:06 --> 404 Page Not Found: Analytics/api
+ERROR - 2026-11-13 03:55:06 --> 404 Page Not Found: Dashboard/api
+ERROR - 2026-11-13 03:55:06 --> 404 Page Not Found: Bi/api
+ERROR - 2026-11-13 03:55:06 --> 404 Page Not Found: Metrics/api
+ERROR - 2026-11-13 03:55:06 --> 404 Page Not Found: Data/api
+ERROR - 2026-11-13 04:07:30 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 04:07:30 --> 404 Page Not Found: Llmstxt/index
+ERROR - 2026-11-13 04:07:31 --> 404 Page Not Found: Well_known/ai_plugin.json
+ERROR - 2026-11-13 04:07:31 --> 404 Page Not Found: Well_known/ucp
+ERROR - 2026-11-13 04:07:31 --> 404 Page Not Found: Well_known/gpc.json
+ERROR - 2026-11-13 04:07:32 --> 404 Page Not Found: Team/index
+ERROR - 2026-11-13 04:07:32 --> 404 Page Not Found: Our_team/index
+ERROR - 2026-11-13 04:07:34 --> 404 Page Not Found: Pages/team
+ERROR - 2026-11-13 04:07:34 --> 404 Page Not Found: About/team
+ERROR - 2026-11-13 04:07:34 --> 404 Page Not Found: Meet_the_team/index
+ERROR - 2026-11-13 04:07:36 --> 404 Page Not Found: Adstxt/index
+ERROR - 2026-11-13 04:07:38 --> 404 Page Not Found: Well_known/security.txt
+ERROR - 2026-11-13 04:07:38 --> 404 Page Not Found: Securitytxt/index
+ERROR - 2026-11-13 04:43:28 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 04:55:58 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 05:15:28 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 06:59:49 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 06:59:49 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 06:59:49 --> 404 Page Not Found: Sitemapxml/index
+ERROR - 2026-11-13 07:00:00 --> 404 Page Not Found: Llmstxt/index
+ERROR - 2026-11-13 07:00:04 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 07:00:04 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 07:00:21 --> 404 Page Not Found: Demo@gmailcom/index
+ERROR - 2026-11-13 07:01:01 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-11-13 07:01:15 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-13 07:02:03 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-13 07:02:16 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-11-13 07:11:28 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-13 07:11:29 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-11-13 07:12:07 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 07:58:12 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 09:23:36 --> 404 Page Not Found: Image/serviseimage
+ERROR - 2026-11-13 09:40:03 --> 404 Page Not Found: Sitemapxml/index
+ERROR - 2026-11-13 09:40:07 --> 404 Page Not Found: Sitemapxml/index
+ERROR - 2026-11-13 09:40:07 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 10:34:34 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 10:35:32 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 10:37:10 --> 404 Page Not Found: Service/industry_construction_2
+ERROR - 2026-11-13 11:42:36 --> 404 Page Not Found: Product/have_due
+ERROR - 2026-11-13 12:42:40 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 13:54:38 --> 404 Page Not Found: Service/rcc_concrete_surface_leakage_treatment_pu_system_2
+ERROR - 2026-11-13 14:06:13 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 14:35:05 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-11-13 14:43:36 --> 404 Page Not Found: Blog/index
+ERROR - 2026-11-13 14:43:37 --> 404 Page Not Found: Backup/index
+ERROR - 2026-11-13 14:43:37 --> 404 Page Not Found: New/index
+ERROR - 2026-11-13 14:43:38 --> 404 Page Not Found: Wp/index
+ERROR - 2026-11-13 14:43:39 --> 404 Page Not Found: Wordpress/index
+ERROR - 2026-11-13 14:43:39 --> 404 Page Not Found: Old/index
+ERROR - 2026-11-13 16:45:05 --> 404 Page Not Found: Contact_us/index
+ERROR - 2026-11-13 17:52:32 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 17:52:33 --> 404 Page Not Found: Llmstxt/index
+ERROR - 2026-11-13 19:52:54 --> 404 Page Not Found: Adstxt/index
+ERROR - 2026-11-13 19:58:26 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 23:11:59 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-13 23:26:40 --> 404 Page Not Found: About/abbi.php
+ERROR - 2026-11-13 23:26:47 --> 404 Page Not Found: Lwvwpmgphp/index
+ERROR - 2026-11-13 23:26:48 --> 404 Page Not Found: Zkxvrpephp/index
+ERROR - 2026-11-13 23:26:50 --> 404 Page Not Found: Gaewowpphp/index
+ERROR - 2026-11-13 23:26:50 --> 404 Page Not Found: CAE_25php/index
+ERROR - 2026-11-13 23:26:54 --> 404 Page Not Found: Well_known/ccc.php
+ERROR - 2026-11-13 23:27:14 --> 404 Page Not Found: About/bnbqwpnw.php
+ERROR - 2026-11-13 23:27:17 --> 404 Page Not Found: Kvuybadphp/index
+ERROR - 2026-11-13 23:27:18 --> 404 Page Not Found: Alvlgckphp/index
+ERROR - 2026-11-13 23:27:20 --> 404 Page Not Found: Well_known/sid3.php

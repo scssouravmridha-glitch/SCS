@@ -1,0 +1,117 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2026-05-31 00:08:26 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-05-31 00:08:27 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-05-31 00:12:20 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 00:14:39 --> Severity: Warning --> fsockopen(): unable to connect to sandbox.smtp.mailtrap.io:2525 (Connection timed out) /home/swarupc1/public_html/system/libraries/Email.php 2069
+ERROR - 2026-05-31 00:14:47 --> Severity: Warning --> fsockopen(): unable to connect to sandbox.smtp.mailtrap.io:2525 (Connection timed out) /home/swarupc1/public_html/system/libraries/Email.php 2069
+ERROR - 2026-05-31 00:16:04 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-05-31 00:16:23 --> 404 Page Not Found: Wwwyoutubecom/@swarupconstructionsolution9528
+ERROR - 2026-05-31 00:19:49 --> 404 Page Not Found: Pages/service_provider
+ERROR - 2026-05-31 01:09:00 --> 404 Page Not Found: Kids_hoodies/index
+ERROR - 2026-05-31 01:13:12 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 01:15:14 --> 404 Page Not Found: Tag_directory/index
+ERROR - 2026-05-31 02:13:40 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 03:13:22 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 04:07:17 --> 404 Page Not Found: T_shirts/index
+ERROR - 2026-05-31 04:12:58 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 05:07:30 --> 404 Page Not Found: Privacy_policy/demo@gmail.com
+ERROR - 2026-05-31 05:09:15 --> 404 Page Not Found: Pins/index
+ERROR - 2026-05-31 05:13:36 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 05:17:12 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-05-31 05:17:30 --> 404 Page Not Found: Create_synergy_by_engaging_with_higher_education/index
+ERROR - 2026-05-31 05:17:34 --> 404 Page Not Found: Create_synergy_by_engaging_with_higher_education/index
+ERROR - 2026-05-31 05:19:25 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-05-31 05:24:38 --> 404 Page Not Found: Category/mechanical_engineering
+ERROR - 2026-05-31 05:32:28 --> 404 Page Not Found: User_2/admin
+ERROR - 2026-05-31 06:12:36 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 06:49:03 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-05-31 07:13:41 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 07:55:04 --> 404 Page Not Found: Tel:01790491776/index
+ERROR - 2026-05-31 08:13:08 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 08:14:45 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-05-31 08:38:30 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 1
+ERROR - 2026-05-31 08:38:30 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 5
+ERROR - 2026-05-31 08:38:30 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 18
+ERROR - 2026-05-31 08:38:30 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 21
+ERROR - 2026-05-31 08:38:30 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 27
+ERROR - 2026-05-31 09:13:03 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 09:15:04 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-05-31 09:57:50 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-05-31 10:05:47 --> 404 Page Not Found: Pages/contact_us
+ERROR - 2026-05-31 10:12:33 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 10:14:23 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-05-31 10:43:37 --> 404 Page Not Found: Policies/shipping_policy
+ERROR - 2026-05-31 10:47:05 --> 404 Page Not Found: Tank_top/index
+ERROR - 2026-05-31 10:49:06 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-05-31 10:49:09 --> 404 Page Not Found: Privacy_policy/sitemap.xml
+ERROR - 2026-05-31 11:08:40 --> 404 Page Not Found: Service/industry_construction_2
+ERROR - 2026-05-31 11:12:24 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 12:07:25 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-05-31 12:12:58 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 13:13:12 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 13:31:10 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-05-31 13:35:08 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-05-31 13:43:21 --> 404 Page Not Found: Service/rcc_concrete_surface_leakage_treatment_pu_system
+ERROR - 2026-05-31 14:12:25 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 15:12:36 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 15:39:17 --> 404 Page Not Found: Feed/index
+ERROR - 2026-05-31 16:11:58 --> 404 Page Not Found: Comments/feed
+ERROR - 2026-05-31 16:12:54 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 16:13:26 --> 404 Page Not Found: Shop/feed
+ERROR - 2026-05-31 16:48:40 --> 404 Page Not Found: Wp/index
+ERROR - 2026-05-31 16:48:41 --> 404 Page Not Found: Backup/index
+ERROR - 2026-05-31 16:48:42 --> 404 Page Not Found: New/index
+ERROR - 2026-05-31 16:48:42 --> 404 Page Not Found: Blog/index
+ERROR - 2026-05-31 16:48:43 --> 404 Page Not Found: Old/index
+ERROR - 2026-05-31 16:48:43 --> 404 Page Not Found: Wordpress/index
+ERROR - 2026-05-31 17:13:15 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 18:10:08 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-05-31 18:11:08 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-05-31 18:12:49 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-05-31 18:13:25 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 18:24:45 --> 404 Page Not Found: Service/building_expansion_joint_sealant_system
+ERROR - 2026-05-31 18:41:14 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-05-31 18:41:18 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-05-31 19:12:43 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 19:35:02 --> Severity: Warning --> fsockopen(): unable to connect to sandbox.smtp.mailtrap.io:2525 (Connection timed out) /home/swarupc1/public_html/system/libraries/Email.php 2069
+ERROR - 2026-05-31 20:12:30 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 20:38:05 --> 404 Page Not Found: Product/greenseal_100_integral_waterproofing_compound
+ERROR - 2026-05-31 21:08:21 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-05-31 21:13:05 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 21:51:31 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-05-31 22:12:50 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-05-31 22:44:53 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-05-31 22:48:51 --> 404 Page Not Found: 1sql/index
+ERROR - 2026-05-31 22:48:52 --> 404 Page Not Found: Backupsql/index
+ERROR - 2026-05-31 22:48:52 --> 404 Page Not Found: Databasesql/index
+ERROR - 2026-05-31 22:48:53 --> 404 Page Not Found: Datasql/index
+ERROR - 2026-05-31 22:48:54 --> 404 Page Not Found: Db_backupsql/index
+ERROR - 2026-05-31 22:48:54 --> 404 Page Not Found: Dbdumpsql/index
+ERROR - 2026-05-31 22:48:57 --> 404 Page Not Found: Dbsql/index
+ERROR - 2026-05-31 22:48:57 --> 404 Page Not Found: Dumpsql/index
+ERROR - 2026-05-31 22:48:58 --> 404 Page Not Found: Swarupconstructionsolutionsql/index
+ERROR - 2026-05-31 22:48:58 --> 404 Page Not Found: Swarupconstructionsolution_dbsql/index
+ERROR - 2026-05-31 22:48:59 --> 404 Page Not Found: Localhostsql/index
+ERROR - 2026-05-31 22:49:00 --> 404 Page Not Found: Mysqldumpsql/index
+ERROR - 2026-05-31 22:49:02 --> 404 Page Not Found: Mysqlsql/index
+ERROR - 2026-05-31 22:49:02 --> 404 Page Not Found: Sitesql/index
+ERROR - 2026-05-31 22:49:03 --> 404 Page Not Found: Sqlsql/index
+ERROR - 2026-05-31 22:49:04 --> 404 Page Not Found: Tempsql/index
+ERROR - 2026-05-31 22:49:06 --> 404 Page Not Found: Translatesql/index
+ERROR - 2026-05-31 22:49:07 --> 404 Page Not Found: Userssql/index
+ERROR - 2026-05-31 22:49:07 --> 404 Page Not Found: Wwwsql/index
+ERROR - 2026-05-31 22:49:08 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-05-31 22:49:09 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-05-31 22:49:12 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-05-31 22:49:14 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-05-31 22:49:14 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-05-31 22:49:17 --> 404 Page Not Found: Wp_content/database.sql
+ERROR - 2026-05-31 22:49:17 --> 404 Page Not Found: Backups/database.sql
+ERROR - 2026-05-31 22:49:18 --> 404 Page Not Found: Blog/backup.sql
+ERROR - 2026-05-31 22:49:20 --> 404 Page Not Found: Blog/mysql.sql
+ERROR - 2026-05-31 22:49:21 --> 404 Page Not Found: Blog/swarupconstructionsolution.sql
+ERROR - 2026-05-31 22:49:22 --> 404 Page Not Found: Wp_content/mysql.sql
+ERROR - 2026-05-31 22:49:23 --> 404 Page Not Found: Blog/db.sql
+ERROR - 2026-05-31 22:49:24 --> 404 Page Not Found: Database/backup.sql
+ERROR - 2026-05-31 23:12:53 --> 404 Page Not Found: Foxyphp/index

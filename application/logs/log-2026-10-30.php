@@ -1,0 +1,79 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2026-10-30 02:44:58 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 02:52:43 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 02:52:43 --> 404 Page Not Found: Sitemapxml/index
+ERROR - 2026-10-30 02:52:44 --> 404 Page Not Found: R67fuzr8efpozhxvgu8f/index
+ERROR - 2026-10-30 02:52:44 --> 404 Page Not Found: Z9x8c7v6b5_debug_trigger_swarupconstructionsolutioncom/index
+ERROR - 2026-10-30 02:52:44 --> 404 Page Not Found: 0fxaoyc3vwgn0a09e57j/index
+ERROR - 2026-10-30 02:52:44 --> 404 Page Not Found: Ngswjson/index
+ERROR - 2026-10-30 06:11:34 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 1
+ERROR - 2026-10-30 06:11:34 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 5
+ERROR - 2026-10-30 06:11:34 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 18
+ERROR - 2026-10-30 06:11:34 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 21
+ERROR - 2026-10-30 06:11:34 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_service_detail.php 27
+ERROR - 2026-10-30 06:18:37 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 06:36:18 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 06:41:12 --> 404 Page Not Found: Get_in_touch/index
+ERROR - 2026-10-30 07:36:07 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 08:45:49 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 08:45:52 --> 404 Page Not Found: Sitemapxml/index
+ERROR - 2026-10-30 08:45:52 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 08:45:53 --> 404 Page Not Found: Sitemap_indexxml/index
+ERROR - 2026-10-30 11:25:03 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 11:25:23 --> 404 Page Not Found: Service/industry_construction_2
+ERROR - 2026-10-30 12:40:47 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 12:40:47 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 12:40:49 --> 404 Page Not Found: Product/have_due
+ERROR - 2026-10-30 13:12:45 --> 404 Page Not Found: Apple_touch_icon_precomposedpng/index
+ERROR - 2026-10-30 13:12:45 --> 404 Page Not Found: Apple_touch_iconpng/index
+ERROR - 2026-10-30 13:17:37 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 13:24:23 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 13:40:20 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:21 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:35 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:35 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:36 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:36 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:36 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:36 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:36 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:37 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:37 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:37 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:37 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:37 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:37 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:37 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:37 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:38 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:38 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:38 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:38 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:38 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:39 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:39 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:39 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 13:40:39 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-10-30 13:40:40 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 14:54:59 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 15:05:07 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 18:02:36 --> 404 Page Not Found: Bc/index
+ERROR - 2026-10-30 18:02:36 --> 404 Page Not Found: Bk/index
+ERROR - 2026-10-30 18:02:37 --> 404 Page Not Found: Wordpress/index
+ERROR - 2026-10-30 18:02:37 --> 404 Page Not Found: New/index
+ERROR - 2026-10-30 18:02:38 --> 404 Page Not Found: Old/index
+ERROR - 2026-10-30 18:02:38 --> 404 Page Not Found: Main/index
+ERROR - 2026-10-30 18:02:39 --> 404 Page Not Found: Wp/index
+ERROR - 2026-10-30 18:02:40 --> 404 Page Not Found: Backup/index
+ERROR - 2026-10-30 18:12:12 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 18:23:42 --> 404 Page Not Found: Sitemapsxml/index
+ERROR - 2026-10-30 19:04:02 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 19:04:04 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-10-30 19:34:20 --> 404 Page Not Found: Sitemapsxml/index
+ERROR - 2026-10-30 19:54:24 --> 404 Page Not Found: Tag/fuel_gas
+ERROR - 2026-10-30 19:54:27 --> 404 Page Not Found: Tag/fuel_gas
+ERROR - 2026-10-30 20:39:44 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 22:37:38 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-10-30 23:26:38 --> 404 Page Not Found: Contact_us/index
+ERROR - 2026-10-30 23:26:40 --> 404 Page Not Found: Contact_us/index

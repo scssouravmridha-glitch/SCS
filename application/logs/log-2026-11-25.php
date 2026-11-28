@@ -1,0 +1,42 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2026-11-25 00:14:10 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-11-25 01:42:35 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-25 01:42:59 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-11-25 04:24:51 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-25 05:49:03 --> 404 Page Not Found: Demo%40gmailcom/index
+ERROR - 2026-11-25 07:53:49 --> 404 Page Not Found: Well_known/traffic_advice
+ERROR - 2026-11-25 07:54:06 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-25 07:54:06 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-11-25 07:56:37 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-25 07:56:38 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-11-25 08:51:25 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-25 08:51:29 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-25 10:55:24 --> 404 Page Not Found: Testimonial/demo@gmail.com
+ERROR - 2026-11-25 11:05:48 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-25 11:05:52 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-25 11:05:52 --> 404 Page Not Found: Product/have_due
+ERROR - 2026-11-25 16:21:32 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-25 17:13:10 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-25 17:13:23 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-25 17:14:51 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-25 17:14:51 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-25 17:20:10 --> 404 Page Not Found: Wordpress/index
+ERROR - 2026-11-25 17:20:11 --> 404 Page Not Found: New/index
+ERROR - 2026-11-25 17:20:11 --> 404 Page Not Found: Backup/index
+ERROR - 2026-11-25 17:20:13 --> 404 Page Not Found: Bc/index
+ERROR - 2026-11-25 17:20:13 --> 404 Page Not Found: Main/index
+ERROR - 2026-11-25 17:20:13 --> 404 Page Not Found: Bk/index
+ERROR - 2026-11-25 17:20:14 --> 404 Page Not Found: Old/index
+ERROR - 2026-11-25 17:20:14 --> 404 Page Not Found: Wp/index
+ERROR - 2026-11-25 17:40:19 --> 404 Page Not Found: Product/greenseal_polysulphide_sealant
+ERROR - 2026-11-25 18:26:34 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-11-25 20:08:43 --> Severity: Warning --> fsockopen(): unable to connect to sandbox.smtp.mailtrap.io:2525 (Connection timed out) /home/swarupc1/public_html/system/libraries/Email.php 2069
+ERROR - 2026-11-25 20:26:32 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-11-25 20:33:57 --> 404 Page Not Found: Product/have_due
+ERROR - 2026-11-25 20:47:54 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-25 20:56:09 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-25 21:32:55 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-25 21:33:36 --> 404 Page Not Found: Service/building_retrofitting_system
+ERROR - 2026-11-25 23:57:53 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-11-25 23:58:10 --> 404 Page Not Found: Service/building_core_cutting_rebar_scanning_system

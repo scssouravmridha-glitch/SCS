@@ -1,0 +1,129 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2026-08-24 00:01:55 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 00:49:01 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 01:02:06 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 01:19:56 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 01:21:03 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 01:21:16 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 01:21:20 --> 404 Page Not Found: Public/assets
+ERROR - 2026-08-24 01:21:29 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 02:01:40 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 02:06:14 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-08-24 02:16:22 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 02:16:38 --> 404 Page Not Found: Wp_json/index
+ERROR - 2026-08-24 02:16:38 --> 404 Page Not Found: Xmlrpcphp/index
+ERROR - 2026-08-24 02:16:39 --> 404 Page Not Found: Wp_loginphp/index
+ERROR - 2026-08-24 02:16:40 --> 404 Page Not Found: Feed/index
+ERROR - 2026-08-24 02:16:40 --> 404 Page Not Found: Rss/index
+ERROR - 2026-08-24 02:16:40 --> 404 Page Not Found: Atom/index
+ERROR - 2026-08-24 03:01:59 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 04:01:34 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 04:04:35 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-08-24 04:04:35 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-08-24 04:04:36 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-08-24 04:04:36 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-08-24 04:04:36 --> 404 Page Not Found: Public/uploads
+ERROR - 2026-08-24 04:51:21 --> 404 Page Not Found: Contact_us/index
+ERROR - 2026-08-24 05:02:08 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 05:15:00 --> 404 Page Not Found: Db_backupsql/index
+ERROR - 2026-08-24 05:15:00 --> 404 Page Not Found: Mysqlsql/index
+ERROR - 2026-08-24 05:15:00 --> 404 Page Not Found: Wp_content/uploads
+ERROR - 2026-08-24 05:15:00 --> 404 Page Not Found: Wp_content/mysql.sql
+ERROR - 2026-08-24 05:15:00 --> 404 Page Not Found: Localhostsql/index
+ERROR - 2026-08-24 05:15:00 --> 404 Page Not Found: Swarupconstructionsolutioncomsql/index
+ERROR - 2026-08-24 05:15:00 --> 404 Page Not Found: Tempsql/index
+ERROR - 2026-08-24 05:15:00 --> 404 Page Not Found: Sitesql/index
+ERROR - 2026-08-24 05:15:00 --> 404 Page Not Found: Mysqldumpsql/index
+ERROR - 2026-08-24 05:15:00 --> 404 Page Not Found: Datasql/index
+ERROR - 2026-08-24 05:15:10 --> 404 Page Not Found: Sqlsql/index
+ERROR - 2026-08-24 05:15:10 --> 404 Page Not Found: Swarupconstructionsolutioncom_dbsql/index
+ERROR - 2026-08-24 05:15:10 --> 404 Page Not Found: Backupsql/index
+ERROR - 2026-08-24 05:15:10 --> 404 Page Not Found: Translatesql/index
+ERROR - 2026-08-24 05:15:10 --> 404 Page Not Found: Userssql/index
+ERROR - 2026-08-24 05:15:10 --> 404 Page Not Found: Dumpsql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Wwwsql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Sqlsql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Databasesql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Dbsql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Dbdumpsql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Userssql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Backupsql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Translatesql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Dumpsql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: 1sql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Databasesql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Swarupconstructionsolutioncom_dbsql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: 1sql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Dbdumpsql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Wwwsql/index
+ERROR - 2026-08-24 05:15:31 --> 404 Page Not Found: Dbsql/index
+ERROR - 2026-08-24 05:28:42 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 06:01:43 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 06:05:41 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 06:05:42 --> 404 Page Not Found: Comments/feed
+ERROR - 2026-08-24 06:07:38 --> 404 Page Not Found: Shop/feed
+ERROR - 2026-08-24 07:01:53 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 07:04:25 --> 404 Page Not Found: Feed/index
+ERROR - 2026-08-24 07:28:32 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 07:36:12 --> 404 Page Not Found: Product/greenseal_100_integral_waterproofing_compound
+ERROR - 2026-08-24 07:44:27 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 08:02:47 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 08:41:37 --> 404 Page Not Found: Backupzip/index
+ERROR - 2026-08-24 08:41:37 --> 404 Page Not Found: Swarupconstructionsolutionzip/index
+ERROR - 2026-08-24 08:41:38 --> 404 Page Not Found: Laravelzip/index
+ERROR - 2026-08-24 08:41:38 --> 404 Page Not Found: Larazip/index
+ERROR - 2026-08-24 08:41:38 --> 404 Page Not Found: Wp_backupzip/index
+ERROR - 2026-08-24 08:41:39 --> 404 Page Not Found: Apizip/index
+ERROR - 2026-08-24 08:45:16 --> 404 Page Not Found: Login/index
+ERROR - 2026-08-24 09:02:00 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 09:56:41 --> 404 Page Not Found: Apple_touch_icon_precomposedpng/index
+ERROR - 2026-08-24 09:56:41 --> 404 Page Not Found: Apple_touch_iconpng/index
+ERROR - 2026-08-24 10:02:11 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 10:09:58 --> 404 Page Not Found: Project_grid_layout_1/index
+ERROR - 2026-08-24 11:02:29 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 12:02:37 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 12:07:22 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 12:12:43 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 12:12:44 --> 404 Page Not Found: Sitemaptxt/index
+ERROR - 2026-08-24 12:15:56 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 13:02:04 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 13:28:59 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 14:01:59 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 14:43:49 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 14:44:06 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 15:02:33 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 15:47:59 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 15:47:59 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 15:50:16 --> 404 Page Not Found: Navigating_the_covid_19_crisis_through_servitization/index
+ERROR - 2026-08-24 16:01:38 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 17:02:22 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 18:01:43 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 18:07:04 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 18:18:21 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 18:32:03 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 18:32:03 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 18:34:04 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 18:34:05 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 18:38:05 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 18:40:05 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 18:44:17 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 18:46:37 --> 404 Page Not Found: Public/style.css
+ERROR - 2026-08-24 19:01:41 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 19:48:03 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 20:01:53 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 21:02:29 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 21:09:16 --> 404 Page Not Found: Robotstxt/index
+ERROR - 2026-08-24 22:01:56 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 22:22:49 --> 404 Page Not Found: Product/greengrouts_1040
+ERROR - 2026-08-24 23:01:36 --> 404 Page Not Found: Foxyphp/index
+ERROR - 2026-08-24 23:25:37 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_portfolio_detail.php 1
+ERROR - 2026-08-24 23:25:37 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_portfolio_detail.php 5
+ERROR - 2026-08-24 23:25:37 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_portfolio_detail.php 22
+ERROR - 2026-08-24 23:25:37 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_portfolio_detail.php 24
+ERROR - 2026-08-24 23:25:37 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_portfolio_detail.php 63
+ERROR - 2026-08-24 23:25:37 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_portfolio_detail.php 72
+ERROR - 2026-08-24 23:25:37 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_portfolio_detail.php 76
+ERROR - 2026-08-24 23:25:37 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_portfolio_detail.php 80
+ERROR - 2026-08-24 23:25:37 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_portfolio_detail.php 84
+ERROR - 2026-08-24 23:25:37 --> Severity: Notice --> Trying to access array offset on value of type null /home/swarupc1/public_html/application/views/view_portfolio_detail.php 92
